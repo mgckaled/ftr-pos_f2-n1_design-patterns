@@ -1,6 +1,11 @@
 # Singleton: O Padrão Mais Controverso
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-criacionais-creational-patterns) a página anterior
+>
+> [SLIDES](../presentations/6_facade.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/f_facade/) dado pelo professor
 
 ## Índice
 

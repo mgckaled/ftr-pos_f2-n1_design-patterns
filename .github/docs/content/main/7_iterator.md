@@ -1,6 +1,11 @@
 # Iterator Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-comportamentais-behavioral-patterns) a página anterior
+>
+> [SLIDES](../presentations/7_iterator.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/g_iterator/) dado pelo professor
 
 ## Índice
 

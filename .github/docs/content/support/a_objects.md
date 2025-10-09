@@ -1,6 +1,8 @@
 # O Que É Um Objeto?
 
-## 🧒 Para Uma Criança de 5 Anos
+> [Retornar](../../../../README.md#introdução)
+
+## Para Uma Criança de 5 Anos
 
 **Um objeto é uma "coisa" no computador que tem nome e pode fazer coisas.**
 
@@ -23,7 +25,7 @@ Você pode ter vários objetos diferentes, como vários brinquedos diferentes!
 
 ---
 
-## 🎓 Para Um Estudante
+## Para Um Estudante
 
 **Um objeto é uma entidade que combina dados (propriedades) e comportamentos (métodos) em uma única unidade.**
 
@@ -53,7 +55,7 @@ Em programação, "instância" e "objeto" são praticamente sinônimos - uma ins
 
 ---
 
-## 💼 Para Um Profissional
+## Para Um Profissional
 
 **Um objeto é uma estrutura de dados que encapsula estado (fields) e comportamento (methods), representando uma entidade com identidade única em memória.**
 

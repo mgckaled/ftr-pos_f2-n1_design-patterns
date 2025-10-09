@@ -1,6 +1,25 @@
 # O Que É Uma Instância?
 
-## 🧒 Para Uma Criança de 5 Anos
+> [Retornar](../../../../README.md#introdução)
+
+## Índice
+
+- [O Que É Uma Instância?](#o-que-é-uma-instância)
+  - [Índice](#índice)
+  - [Para Uma Criança de 5 Anos](#para-uma-criança-de-5-anos)
+  - [Para Um Estudante](#para-um-estudante)
+    - [Analogia com o Mundo Real](#analogia-com-o-mundo-real)
+    - [**Características Importantes:**](#características-importantes)
+    - [**Visualizando na Memória:**](#visualizando-na-memória)
+  - [Para Um Profissional](#para-um-profissional)
+    - [**Definição Técnica:**](#definição-técnica)
+    - [**Modelo de Memória:**](#modelo-de-memória)
+    - [**Ciclo de Vida da Instância:**](#ciclo-de-vida-da-instância)
+    - [**Considerações Avançadas:**](#considerações-avançadas)
+    - [**Performance Considerations:**](#performance-considerations)
+    - [**Conclusão Profissional:**](#conclusão-profissional)
+
+## Para Uma Criança de 5 Anos
 
 **Imagine que você tem um molde de fazer biscoitos em forma de estrela.**
 
@@ -29,7 +48,7 @@ Molde de Estrela (Classe)
 ⭐ Biscoito 3 (Instância) - simples
 ```
 
-## 🎓 Para Um Estudante
+## Para Um Estudante
 
 **Uma instância é um objeto concreto criado a partir de uma classe.**
 
@@ -123,7 +142,7 @@ Instância carro2 [0x7f8a2c002]:
 └─ velocidade: 0
 ```
 
-## 💼 Para Um Profissional
+## Para Um Profissional
 
 **Uma instância é a materialização concreta de uma classe em tempo de execução, representando um objeto alocado na heap com seu próprio estado, identidade e comportamento.**
 

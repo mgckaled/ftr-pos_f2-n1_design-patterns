@@ -1,6 +1,11 @@
 # Facade Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-estruturais-structural-patterns) a página anterior
+>
+> [SLIDES](../presentations/) das aulas
+>
+> [CÓDIDO](../../../../src/e_decorator/) dado pelo professor
 
 ## Índice
 

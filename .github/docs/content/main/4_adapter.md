@@ -1,6 +1,11 @@
 # Adapter Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-estruturais-structural-patterns) a página anterior
+>
+> [SLIDES](../presentations/4_adapter.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/d_adapter/) dado pelo professor
 
 ## Índice
 

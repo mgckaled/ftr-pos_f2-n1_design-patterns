@@ -1,6 +1,11 @@
 # Decorator Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-estruturais-structural-patterns) a página anterior
+>
+> [SLIDES](../presentations/5_decorator.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/e_decorator/) dado pelo professor
 
 ## Índice
 

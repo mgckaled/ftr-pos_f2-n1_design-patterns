@@ -1,6 +1,11 @@
 # Factory Method Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-criacionais-creational-patterns) a página anterior
+>
+> [SLIDES](../presentations/3_factory-method.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/c_factory-method/) dado pelo professor
 
 ## Índice
 

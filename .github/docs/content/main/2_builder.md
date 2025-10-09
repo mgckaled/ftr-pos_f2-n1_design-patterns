@@ -1,6 +1,11 @@
 # Builder Pattern
 
+> [!NOTE]
 > [Retornar](../../../../README.md#padrões-criacionais-creational-patterns) a página anterior
+>
+> [SLIDES](../presentations/2_builder.pdf) das aulas
+>
+> [CÓDIDO](../../../../src/b_builder/) dado pelo professor
 
 ## Índice
 
