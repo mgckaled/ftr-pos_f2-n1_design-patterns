@@ -22,9 +22,9 @@ Repositório pessoal de registro, referência e suporte para fins de aprendizado
 > [!NOTE]
 > [SLIDES](./.github/docs/content/presentations/) das aulas
 >
-> [EXEMPLOS EM CÓDIGO](./src/) d peladoo professor
+> [EXEMPLOS EM CÓDIGO](./src/) d peladoo profes
 >
-> [QUESTIONÁRIO AVAIATIVO](./.github/docs/content/assessments/q.md)
+> [QUESTIONÁRIO AVALIATIVO](./.github/docs/content/assessments/q.md)
 
 ### Introdução
 
@@ -73,6 +73,8 @@ Os padrões comportamentais caracterizam as formas como classes e objetos **inte
 - [Strategy](./.github/docs/content/main/8_strategy.md) / [`código`](./src/h_strategy/)
 - [Observer](./.github/docs/content/main/9_observer.md) / [`código`](./src/i_observer/)
 
+---
+
 ### Os Mais Importantes no Contexto Node.js/React
 
 1. **Singleton** - Conexões de banco, configurações
@@ -101,7 +103,7 @@ Os padrões comportamentais caracterizam as formas como classes e objetos **inte
 - Domain-Driven Design (DDD)
 - Microservices patterns
 
-**Paradigmas de Programação
+**Paradigmas de Programação**:
 
 - Programação Orientada a Objetos (aprofundar)
 - Programação Funcional (complementar)
